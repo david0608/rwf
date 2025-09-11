@@ -3,5 +3,4 @@ resolver = "2"
 members = [
     "rwf",
     "rwf-derive",
-    "rwf-example",
 ]
